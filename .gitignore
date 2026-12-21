@@ -1,0 +1,5 @@
+frames/
+*.wav
+__pycache__/
+*.pyc
+.DS_Store
